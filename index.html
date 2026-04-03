@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DentalCare | Tu sonrisa es nuestra prioridad</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <h1 class="logo">🦷 DentalCare</h1>
+      <ul class="menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#juego">Juego</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <!-- HERO -->
+   <section class="hero" id="inicio">
+  <div class="hero-contenido">
+    <h2>Tu sonrisa merece lo mejor</h2>
+    <p>Atención dental profesional con tecnología de punta</p>
+    <a href="#servicios" class="btn">Ver Servicios</a>
+    <a href="#contacto" class="btn-secundario">Agendar Cita</a>
+  </div>
+</section>
+
+    <!-- SERVICIOS -->
+    <section class="servicios" id="servicios">
+      <h2>Nuestros Servicios</h2>
+      <p class="subtitulo">Todo lo que necesitas para tu salud dental</p>
+
+      <div class="cards">
+        <div class="card">
+          <img src="img/cepillo.jpg" alt="Limpieza" />
+          <h3>🪥 Limpieza Dental</h3>
+          <p>Limpieza profunda y eliminación de sarro para una boca sana.</p>
+        </div>
+        <div class="card">
+          <img src="img/sonrisa.jpg" alt="Blanqueamiento" />
+          <h3>✨ Blanqueamiento</h3>
+          <p>Recupera el brillo natural de tu sonrisa con nuestro tratamiento.</p>
+        </div>
+        <div class="card">
+          <img src="img/silla.jpg" alt="Ortodoncia" />
+          <h3>😁 Ortodoncia</h3>
+          <p>Brackets y alineadores para una sonrisa perfectamente alineada.</p>
+        </div>
+      </div>
+    </section>
+
+     <!-- JUEGO -->
+    <section class="juego-seccion" id="juego">
+      <h2>🎮 ¡Atrapa las Caries!</h2>
+      <p class="subtitulo">Ayuda al dentista a limpiar las caries antes de que lleguen abajo</p>
+      <div class="juego-info">
+        <span>❤️ Vidas: <strong id="vidas">3</strong></span>
+        <span>⭐ Puntos: <strong id="puntos">0</strong></span>
+      </div>
+      <canvas id="canvas" width="400" height="400"></canvas>
+      <br />
+      <button class="btn-juego" id="btn-juego">▶ Iniciar Juego</button>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section class="nosotros" id="nosotros">
+      <div class="nosotros-contenido">
+        <div class="nosotros-imagen">
+          <img src="img/dentista.jpg" alt="Nuestro equipo" />
+        </div>
+        <div class="nosotros-texto">
+          <h2>¿Por qué elegirnos?</h2>
+          <p>Contamos con más de 10 años de experiencia brindando atención dental de calidad. Nuestro equipo de especialistas está comprometido con tu salud y bienestar.</p>
+          <ul class="lista-beneficios">
+            <li>✅ Tecnología de última generación</li>
+            <li>✅ Atención personalizada</li>
+            <li>✅ Precios accesibles</li>
+            <li>✅ Horarios flexibles</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+<!-- TESTIMONIOS -->
+<section class="testimonios">
+  <h2>Lo que dicen nuestros pacientes</h2>
+  <p class="subtitulo">Experiencias reales de personas reales</p>
+
+  <div class="testimonio-cards">
+    <div class="testimonio-card">
+      <p>"El mejor consultorio dental que he visitado. El equipo es muy profesional y amable."</p>
+      <div class="testimonio-autor">
+        <span class="testimonio-nombre">— Ana Isabel Sarmiento</span>
+        <span class="estrellas">⭐⭐⭐⭐⭐</span>
+      </div>
+    </div>
+
+    <div class="testimonio-card">
+      <p>"Me hicieron el blanqueamiento y quedé encantado con los resultados. 100% recomendado."</p>
+      <div class="testimonio-autor">
+        <span class="testimonio-nombre">— Samuel López</span>
+        <span class="estrellas">⭐⭐⭐⭐⭐</span>
+      </div>
+    </div>
+
+    <div class="testimonio-card">
+      <p>"Excelente atención desde el primer momento. Me sentí muy cómoda durante todo el tratamiento."</p>
+      <div class="testimonio-autor">
+        <span class="testimonio-nombre">— Marie Claire Slaughter</span>
+        <span class="estrellas">⭐⭐⭐⭐⭐</span>
+      </div>
+    </div>
+  </div>
+</section>
+    <!-- CONTACTO -->
+<section class="contacto" id="contacto">
+  <h2>Agenda tu Cita</h2>
+  <p class="subtitulo">Estamos listos para atenderte</p>
+
+  <div class="contacto-contenido">
+    <div class="contacto-info">
+      <div class="info-item"> 📞111-111-1111</div>
+      <div class="info-item">Lun - Vie: 8:00 a.m - 6:00 p.m</div>
+      <div class="info-item">Sábados: 8:00 a.m - 12:00 p.m</div>
+      <div class="info-item">Domingos: Cerrado</div>
+    </div>
+
+    <form class="formulario" id="formulario">
+      <input type="text" placeholder="Tu nombre completo" class="input" required />
+      <input type="email" placeholder="Tu correo electrónico" class="input" required />
+      <input type="tel" placeholder="Tu número de celular" class="input" required />
+      <select class="input" required>
+        <option value="">Selecciona un servicio</option>
+        <option value="limpieza">Limpieza Dental</option>
+        <option value="blanqueamiento">Blanqueamiento</option>
+        <option value="ortodoncia">Ortodoncia</option>
+        <option value="otro">Otro</option>
+      </select>
+      <input type="date" class="input" required />
+      <button type="submit" class="btn" style="width:100%; border:none; cursor:pointer;">
+        Agendar Cita ✅
+      </button>
+    </form>
+  </div>
+</section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p>© 2026 DentalCare — Todos los derechos reservados 🦷</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
